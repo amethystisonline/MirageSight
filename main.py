@@ -14,7 +14,7 @@ except ModuleNotFoundError:
     import subprocess
     import sys
 
-    install("cactus")
+    install("cactus-compute")
 
     import pip
     import json
